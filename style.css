@@ -1,0 +1,102 @@
+
+
+body {
+    text-align: center;
+    color: rgb(176, 36, 87);
+    font-family: 'Arial', sans-serif;
+    font-style: italic;
+    font-size: 20px;
+}
+#khady {
+    color: rgb(0, 0, 0);
+    font-size: 50px;
+
+}
+
+
+ul {
+    list-style-type: none;
+    margin: 10;
+    padding: 8px;
+    overflow: hidden;
+    background-color: hsla(216, 47%, 23%, 0.721);
+}
+fatou {
+    color: rgb(0, 0, 0);
+}
+header {
+    background-color: rgb(203, 203, 203);
+    padding: 20px;
+    font-size: 10px;
+}
+
+h2 {
+    color: rgb(45, 43, 44);
+    font-size: 35px;
+}
+p {
+    color: rgb(0, 0, 0);
+}
+table {
+    width: 80%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    font-size: 30px;
+    color: #000;
+}
+th, td {
+    border: 2px solid #0f0e0e;
+    padding: 19px;
+    text-align: left;
+
+}
+ form {
+    margin: 15px auto;
+    width: 200px;
+    text-align: left;
+    Color: rgb(26, 20, 20);
+
+        
+    }
+
+input[type="text"], input[type="email"], input[type="date"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 20px;
+}
+nav ul li {
+    display: flex;
+    align-items: center;
+    float: left;
+    color: rgb(205, 210, 214);
+    text-align: center;
+}
+nav ul {
+    display: flex;
+    gap: 30px;
+    color: white;
+    text-align: center;
+    justify-content: center;
+    
+    text-decoration: none;
+    font-size: 40px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+     margin: 25px ;
+    padding: 16px;
+}
+
+input[type="submit"] {
+    background-color: rgb(5, 5, 5);
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    font-size: 20px;
+    cursor: pointer;
+}
+input[type="submit"]:hover {
+    background-color: rgb(16, 14, 14);
+}
